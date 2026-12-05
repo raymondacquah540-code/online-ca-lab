@@ -70,7 +70,7 @@ The same result in the VM's terminal:
 
 - I protected the CA key with a passphrase and kept every key out of this repo with a `.gitignore`.
 - I used the reserved `.test` domain for hostnames so they can never clash with a real website.
-- I set the certificate lifetime to 825 days, because Apple platforms reject certificates from user-added roots that last longer.
+- I set the certificate lifetime to 825 days for this local lab. Apple’s public TLS certificate lifetime limits apply to certificates issued by preinstalled root CAs, not certificates issued by a user-added root like mine. I used a local test CA, so this limit wasn’t necessary for the project.
 
 ## What this build does not do
 
