@@ -1,0 +1,14 @@
+# Private keys and secrets - never commit these
+*.key
+*.key.pem
+*.srl
+private/
+
+# Certificates and requests from the lab (contain subject details)
+*.csr
+*.crt
+*.pem
+
+# Misc
+.DS_Store
+commands-raw.txt
